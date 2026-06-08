@@ -17,52 +17,36 @@ API ini dibuat dengan menggunakan Golang, framework Gin, dan database PostgreSQL
 //Base URL
 
 Jika dijalankan lokal: http://localhost:8080
-Jika di Railway: [Masukkan URL Railway kamu disini]
+Jika di Railway: https://quiz-3-golang-production.up.railway.app
 
-Endpoint Tersedia
+//Endpoint Tersedia: Method, Endpoint, Deskripsi
 
-Method
-
-Endpoint
-
-Deskripsi
-
-GET
-
+//GET
 /api/books
-
 Mengambil semua data buku
 
-GET
-
+//GET
 /api/books/:id
-
 Mengambil detail buku berdasarkan ID
 
-POST
-
+//POST
 /api/books
-
 Menambahkan data buku baru
 
-PUT
-
+//PUT
 /api/books/:id
-
 Mengupdate data buku
 
-DELETE
-
+//DELETE
 /api/books/:id
-
 Menghapus buku berdasarkan ID
 
-Contoh Request Body (POST / PUT)
+//Contoh Request Body (POST / PUT)
 
 {
     "title": "Bumi Manusia",
     "description": "Karya Pramoedya",
-    "image_url": "[http://example.com/bumi.jpg](http://example.com/bumi.jpg)",
+    "image_url": "http://example.com/bumi.jpg",
     "release_year": 1980,
     "price": 95000,
     "total_page": 500,
@@ -70,4 +54,4 @@ Contoh Request Body (POST / PUT)
 }
 
 
-Catatan: Parameter thickness akan diproses secara otomatis oleh sistem backend (tidak perlu dikirim dalam JSON).
+Catatan: Parameter thickness akan diproses secara otomatis oleh sistem backend.
